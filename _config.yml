@@ -1,14 +1,14 @@
 title: Bruno D. A. Pinheiro
 description: Notes and fixes from building and running production systems
-author: Agus Makmun
-github: https://github.com/agusmakmun
+author: Bruno Pinheiro
+github: https://github.com/anpitree
 repo: agusmakmun/agusmakmun.github.io # star count in the header
 about: 'SDE Lead working across the whole stack: backend, frontend, databases and the infrastructure that ships them. These days mostly infrastructure and Next.js, like moving apps off Vercel and Supabase to self-hosted.'
 disqus_shortname: stackproblems
 google_analytics: G-7EFYCH5FQ7 # GA4 measurement ID; analytics is skipped while empty
 
 # Redesign profile (sidebar on the home page)
-tagline: SDE Lead · CDP · CASP
+tagline: R&D · CDP · CASP
 status: Open to consulting
 profile_stats:
   - label: Focus
@@ -21,13 +21,10 @@ stack: [Next.js, PostgreSQL, Docker, Self-hosting, AWS, Redis, Python, Django, C
 social_links:
   - brand: github
     title: GitHub
-    link: 'https://github.com/agusmakmun'
+    link: 'https://github.com/anpitree'
   - brand: linkedin
     title: LinkedIn
-    link: 'https://linkedin.com/in/agusmakmun'
-  - brand: stackoverflow
-    title: Stack Overflow
-    link: 'https://stackoverflow.com/users/6396981'
+    link: 'https://linkedin.com/in/brunodapinheiro'
   - icon: rss_feed
     title: Feed
     link: '/feed.xml'
@@ -42,7 +39,7 @@ nav:
   - text: About
     url: /about/
 
-url: 'https://agusmakmun.github.io'
+url: 'https://anpitree.github.io'
 baseurl: ''
 paginate: 20
 paginate_path: '/page/:num/'
