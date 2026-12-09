@@ -1,4 +1,4 @@
-title: Stack Solutions
+title: Bruno D. A. Pinheiro
 description: Notes and fixes from building and running production systems
 author: Agus Makmun
 github: https://github.com/agusmakmun
@@ -14,7 +14,7 @@ profile_stats:
   - label: Focus
     value: Infra & Next.js
   - label: Experience
-    value: 10+ yrs · since 2015
+    value: 9 yrs · since 2015
 stack: [Next.js, PostgreSQL, Docker, Self-hosting, AWS, Redis, Python, Django, Channels]
 
 # brand = logo in _includes/brand-icon.html (github, linkedin, stackoverflow); icon = Material Symbols name
